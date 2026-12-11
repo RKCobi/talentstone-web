@@ -38,7 +38,7 @@
   @media (max-width: 900px) {
     .n1-top { flex-wrap: wrap; row-gap: 10px; padding: 14px 20px; }
   }
-  .n1-logo { font-family: Georgia, serif; /* wordmark loga – beze změny */ font-size: 19px; letter-spacing: .5px; }
+  .n1-logo { font-family: var(--ff); font-weight: 700; font-size: 21px; letter-spacing: 0; } /* wordmark podle loga B: Source Sans 3 Bold */
   .n1-logo span { color: #c9a86a; } /* "Stone" v mosazné barvě */
   .n1-nav { display: flex; gap: 22px; font-size: 13px; color: #cfd8d3; }
   .n1-nav b { color: #fff; } /* aktivní položka navigace zvýrazněná */
@@ -211,7 +211,8 @@
   .blue .n1-hero { background: linear-gradient(180deg, #253546, #3c5165 70%, #5b7186) !important; } /* hora → šedé nebe */
   .blue .n1-hero h2 { color: #f0f3f6 !important; }
   /* Wordmarky a endorsement „by Cornerstone" ve světle šedé */
-  .blue .n1-logo span, .blue .ob-top .lg span { color: #cfd6dd !important; }
+  .blue .n1-logo span, .blue .ob-top .lg span { color: #f0f3f6 !important; }
+  .blue .n1-logo span span, .blue .ob-top .lg span span { color: #5ab0f2 !important; } /* „Stone“ azurově jako v logu B */
   .blue .n1-by { color: #98a3ae !important; } /* šedý endorsement */
   /* Nebe: světle šedé pozadí sekcí a karet */
   .blue .n1-sec[style] { background: #f0f2f5 !important; } /* inline pozadí sekcí → světle šedé nebe */
@@ -282,37 +283,37 @@
   /* Kickery s inline mosazí (PeopleSphere™ program apod.) → šedé */
   .blue .n1-sec .kicker[style*="c9a86a"] { color: #5c6875 !important; }
   .blue .cs-left .kicker { color: #5c6875 !important; }
-  /* ===== ČERVENÝ AKCENT (Cornerstone red #e41e26 — uzel z loga v prezentaci) =====
+  /* ===== ČERVENÝ AKCENT (Cornerstone red #1976d2 — uzel z loga v prezentaci) =====
      Základem je téma „Hory a nebe" (modrošedá + šedá); červená proložena jen tam,
      kde dává smysl zvýraznění: hlavní CTA, hover, badge „Prověřený“, trust bar,
      kickery a FAQ markery. Mosaz ◆ zůstává identitou sekundárních prvků. */
-  .n1-btn, .n1-cta .a, .n4-cta, .ob-btn { background: #e41e26 !important; color: #ffffff !important; }
+  .n1-btn, .n1-cta .a, .n4-cta, .ob-btn { background: #1976d2 !important; color: #ffffff !important; }
   /* Sekundární (outline) varianty tlačítek zachovány: */
   .n4-cta.sec, .ob-btn.sec { background: none !important; }
   .n4-cta.sec { color: #e7e2d5 !important; }
   .ob-btn.sec { color: #666 !important; }
   /* Hover odkazů v červené (světlejší odstín kvůli tmavému pozadí): */
-  .n1-nav span:hover, .foot-links span:hover { color: #ff9299 !important; }
+  .n1-nav span:hover, .foot-links span:hover { color: #7cc0f5 !important; }
   /* Trust bar: červená linka jako odkaz na červeno-modrý uzel loga Cornerstone: */
-  .n1-trust { border-top: 3px solid #e41e26 !important; }
+  .n1-trust { border-top: 3px solid #1976d2 !important; }
   /* Badge „Prověřený“ v červené: */
-  .n1-ver, .n4-p .rej { background: #fdeff0 !important; color: #b3151e !important; }
+  .n1-ver, .n4-p .rej { background: #e8f1fb !important; color: #1565c0 !important; }
   /* Kickery: červená na světlém pozadí, světlejší na tmavém: */
-  .cs-left .kicker, .n1-sec .kicker { color: #b3151e !important; }
-  .n4-hero .kicker { color: #ff9299 !important; }
+  .cs-left .kicker, .n1-sec .kicker { color: #1565c0 !important; }
+  .n4-hero .kicker { color: #7cc0f5 !important; }
   /* FAQ: červené markery rozbalovacích otázek + hover: */
-  .n1-faq summary::marker { color: #e41e26; }
-  .n1-faq summary:hover { color: #b3151e !important; }
+  .n1-faq summary::marker { color: #1976d2; }
+  .n1-faq summary:hover { color: #1565c0 !important; }
 
   /* ===== ČERVENÁ V „HORY A NEBE" (v4 — smíření akcentů) =====
-     Červená #e41e26 zůstává akcentem i v modrošedém tématu: hlavní CTA, hover,
+     Červená #1976d2 zůstává akcentem i v modrošedém tématu: hlavní CTA, hover,
      badge „Prověřený", trust bar, kickery a FAQ markery. Sekundární prvky
      zůstávají šedé/modrošedé — červená je jen „jehla", ne základ. */
-  .blue .n1-btn, .blue .n1-cta .a, .blue .n4-cta, .blue .ob-btn, { background: #e41e26 !important; color: #ffffff !important; }
+  .blue .n1-btn, .blue .n1-cta .a, .blue .n4-cta, .blue .ob-btn, { background: #1976d2 !important; color: #ffffff !important; }
   .blue .n4-cta.sec { background: none !important; } /* sekundární = šedý outline */
   .blue .ob-btn.sec { background: none !important; color: #666 !important; } /* „Zpět" */
-  .blue .cs-left .kicker { color: #b3151e !important; }
-  .blue .n1-sec .kicker[style*="c9a86a"] { color: #b3151e !important; }
+  .blue .cs-left .kicker { color: #1565c0 !important; }
+  .blue .n1-sec .kicker[style*="c9a86a"] { color: #1565c0 !important; }
   .blue .n1-col .btn { background: #3c5165 !important; color: #e3e8ec !important; } /* karty: modrošedá sekundární */
 
 
@@ -361,12 +362,12 @@
   .n4-p, .n4-b, .n1-col, .n1-exp, .n1-step, .n1-q { transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease, opacity .3s ease; }
   .n4-p:hover, .n4-b:hover, .n1-col:hover, .n1-exp:hover, .n1-step:hover, .n1-q:hover {
     transform: translateY(-6px);
-    box-shadow: 0 16px 30px rgba(44,62,80,.14), inset 0 3px 0 #e41e26;
+    box-shadow: 0 16px 30px rgba(44,62,80,.14), inset 0 3px 0 #1976d2;
     border-color: #b9c6d2;
   }
 
   /* 5) Výběr textu v barvě značky */
-  .wrap ::selection { background: #e41e26; color: #fff; }
+  .wrap ::selection { background: #1976d2; color: #fff; }
 
   /* Respekt k nastavení „snížit pohyb" */
   @media (prefers-reduced-motion: reduce) {
@@ -386,34 +387,34 @@
   #guide { position: fixed; left: 18px; bottom: 18px; z-index: 1200; font-family: var(--ff); }
   #guideChip { display: inline-flex; align-items: center; gap: 9px; background: #2c3e50; color: #fff; border: none; border-radius: 999px; padding: 12px 18px; font-size: 13.5px; font-weight: 600; cursor: pointer; box-shadow: 0 10px 24px rgba(44,62,80,.28); transition: transform .25s ease, background .25s ease; }
   #guideChip:hover { transform: translateY(-2px); background: #3c5165; }
-  #guideChip .dot { width: 8px; height: 8px; border-radius: 50%; background: #e41e26; box-shadow: 0 0 0 0 rgba(228,30,38,.5); animation: pulse 2.2s infinite; }
-  @keyframes pulse { 70% { box-shadow: 0 0 0 9px rgba(228,30,38,0); } 100% { box-shadow: 0 0 0 0 rgba(228,30,38,0); } }
+  #guideChip .dot { width: 8px; height: 8px; border-radius: 50%; background: #1976d2; box-shadow: 0 0 0 0 rgba(25,118,210,.5); animation: pulse 2.2s infinite; }
+  @keyframes pulse { 70% { box-shadow: 0 0 0 9px rgba(25,118,210,0); } 100% { box-shadow: 0 0 0 0 rgba(25,118,210,0); } }
   #guidePanel { position: absolute; left: 0; bottom: 56px; width: 284px; background: #fff; border-radius: 12px; box-shadow: 0 18px 40px rgba(44,62,80,.25); border: 1px solid #e3e8ec; padding: 16px; opacity: 0; transform: translateY(10px) scale(.97); pointer-events: none; transition: opacity .25s ease, transform .25s ease; }
   #guide.open #guidePanel { opacity: 1; transform: none; pointer-events: auto; }
-  #guidePanel .g-title { font-size: 11.5px; letter-spacing: 1.6px; text-transform: uppercase; color: #b3151e; font-weight: 700; margin-bottom: 4px; }
+  #guidePanel .g-title { font-size: 11.5px; letter-spacing: 1.6px; text-transform: uppercase; color: #1565c0; font-weight: 700; margin-bottom: 4px; }
   #guidePanel .g-sub { font-size: 12px; color: #5c6875; margin-bottom: 10px; }
   #guidePanel a { display: block; padding: 10px 12px; border-radius: 8px; font-size: 13px; color: #2c3e50; font-weight: 600; cursor: pointer; text-decoration: none; border: 1px solid transparent; }
-  #guidePanel a:hover { background: #f0f2f5; border-color: #d6dde5; color: #b3151e; }
-  #guidePanel a b { color: #e41e26; font-weight: 700; margin-right: 7px; }
+  #guidePanel a:hover { background: #f0f2f5; border-color: #d6dde5; color: #1565c0; }
+  #guidePanel a b { color: #1976d2; font-weight: 700; margin-right: 7px; }
 
   /* 8) Sticky CTA — objeví se po odscrollování z hero */
-  #stickyCta { position: fixed; right: 18px; bottom: 18px; z-index: 1200; background: #e41e26; color: #fff; border: none; border-radius: 999px; padding: 13px 22px; font-size: 13.5px; font-weight: 700; font-family: var(--ff); cursor: pointer; box-shadow: 0 12px 28px rgba(178,21,30,.4); opacity: 0; transform: translateY(16px); pointer-events: none; transition: opacity .3s ease, transform .3s ease, background .2s ease, color .2s ease; }
+  #stickyCta { position: fixed; right: 18px; bottom: 18px; z-index: 1200; background: #1976d2; color: #fff; border: none; border-radius: 999px; padding: 13px 22px; font-size: 13.5px; font-weight: 700; font-family: var(--ff); cursor: pointer; box-shadow: 0 12px 28px rgba(21,101,192,.4); opacity: 0; transform: translateY(16px); pointer-events: none; transition: opacity .3s ease, transform .3s ease, background .2s ease, color .2s ease; }
   #stickyCta.show { opacity: 1; transform: none; pointer-events: auto; }
-  #stickyCta:hover { background: #ff9299; color: #2c3e50; }
+  #stickyCta:hover { background: #7cc0f5; color: #2c3e50; }
 
   /* 9) Progress bar — tenká červená linka postupu čtení nahoře */
-  #readBar { position: fixed; top: 0; left: 0; height: 3px; width: 0; background: linear-gradient(90deg, #b3151e, #e41e26); z-index: 1300; }
+  #readBar { position: fixed; top: 0; left: 0; height: 3px; width: 0; background: linear-gradient(90deg, #1565c0, #1976d2); z-index: 1300; }
 
   @media (prefers-reduced-motion: reduce) {
     #guideChip .dot { animation: none; }
     #guidePanel, #stickyCta { transition: none; }
-    .jump-flash { animation: none; box-shadow: inset 0 0 0 4px #e41e26; } /* zvýraznění bez animace */
+    .jump-flash { animation: none; box-shadow: inset 0 0 0 4px #1976d2; } /* zvýraznění bez animace */
   }
 
   /* 10) Reference — velké citáty (inspirace Happydance: „Happy customers") */
   .n1-quotes { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 22px; }
   .n1-q { border: 1px solid #d6dde5; border-radius: 12px; padding: 20px 22px 18px; background: #fff; position: relative; }
-  .n1-q::before { content: "„"; font-family: var(--ff); font-size: 52px; line-height: 1; color: #e41e26; position: absolute; top: 8px; left: 16px; }
+  .n1-q::before { content: "„"; font-family: var(--ff); font-size: 52px; line-height: 1; color: #1976d2; position: absolute; top: 8px; left: 16px; }
   .n1-q p { font-family: var(--ff); font-size: 15.5px; color: #2c3e50; line-height: 1.6; margin: 30px 0 14px; font-style: italic; }
   .n1-q .who b { display: block; font-size: 13px; color: #2c3e50; font-family: var(--ff); }
   .n1-q .who span { font-size: 11.5px; color: #5c6875; font-family: var(--ff); }
@@ -423,7 +424,7 @@
   /* 11) Veřejný katalog prověřených odborníků — prvek N3 propojený do hlavního webu */
   .n1-search { display: flex; gap: 10px; margin: 20px 0 6px; max-width: 500px; }
   .n1-search input { flex: 1; padding: 11px 14px; border: 1px solid #c6ced6; border-radius: 8px; font-size: 13px; font-family: var(--ff); outline: none; }
-  .n1-search input:focus { border-color: #e41e26; box-shadow: 0 0 0 3px rgba(228,30,38,.08); }
+  .n1-search input:focus { border-color: #1976d2; box-shadow: 0 0 0 3px rgba(25,118,210,.08); }
   .n1-search button { background: #2c3e50; color: #fff; border: none; border-radius: 8px; padding: 11px 18px; font-size: 13px; font-weight: 600; font-family: var(--ff); cursor: pointer; transition: background .2s ease; }
   .n1-search button:hover { background: #3c5165; }
   .n1-exp.hidden { display: none; }
@@ -432,10 +433,10 @@
   /* 12) Pilíře: DYNAMICKÉ ZVÝRAZNĚNÍ — červená linka přejede kartu po odhalení,
         číslo se za běhu počítadla rozsvítí červeně a hover rozdělí popředí od mlhy */
   .n4-p { overflow: hidden; }
-  .n4-p::after { content: ""; position: absolute; left: 0; top: 0; height: 3px; width: 100%; background: #e41e26; transform: scaleX(0); transform-origin: left center; transition: transform .55s cubic-bezier(.2,.7,.25,1); transition-delay: var(--d, 0ms); }
+  .n4-p::after { content: ""; position: absolute; left: 0; top: 0; height: 3px; width: 100%; background: #1976d2; transform: scaleX(0); transform-origin: left center; transition: transform .55s cubic-bezier(.2,.7,.25,1); transition-delay: var(--d, 0ms); }
   .n4-p.in::after { transform: scaleX(1); }
   .n4-p i { font-variant-numeric: tabular-nums; transition: color .45s ease; }
-  .n4-p i.counting { color: #b3151e !important; }
+  .n4-p i.counting { color: #1565c0 !important; }
   /* Spotlight: karta pod kurzorem vystupuje do popředí, ostatní ustoupí do mlhy */
   .n4-pgrid:hover .n4-p:not(:hover) { opacity: .55; }
   .n4-pgrid .n4-p:hover { transform: translateY(-8px) scale(1.02); }
@@ -445,7 +446,7 @@
 
   /* Odezva na kliknutí navigace/CTA: cílová sekce se krátce zvýrazní červeně
      (viditelný feedback i v náhledech bez vnitřního skrolování) */
-  @keyframes jumpFlash { 0% { box-shadow: inset 0 0 0 4px #e41e26; } 100% { box-shadow: inset 0 0 0 4px transparent; } }
+  @keyframes jumpFlash { 0% { box-shadow: inset 0 0 0 4px #1976d2; } 100% { box-shadow: inset 0 0 0 4px transparent; } }
   .jump-flash { animation: jumpFlash 1.6s ease-out 1; }
   /* ===== TESTOVACÍ VERZE: lišta, esence, Tally ===== */
   #testBar { background: #e41e26; color: #fff; font-family: var(--ff); font-size: 13px; text-align: center; padding: 8px 16px; }
@@ -454,7 +455,7 @@
   .tally-card { background: #fff; border-radius: 14px; box-shadow: 0 10px 40px rgba(20,30,25,.14); max-width: 760px; margin: 0 auto; padding: 22px 26px 10px; }
   .tally-card iframe { display: block; width: 100%; border: 0; min-height: 420px; }
   .tally-fallback { font-family: var(--ff); font-size: 12.5px; color: #5c6875; text-align: center; margin-top: 12px; }
-  .tally-fallback a { color: #b3151e; }
+  .tally-fallback a { color: #1565c0; }
   @media (max-width: 600px) { .tally-card { padding: 14px 12px 6px; } }
 
   /* ===== FÁZE 1: nadpisy, rozcestník, mobil ===== */
@@ -465,17 +466,17 @@
   .n1-q p { font-style: normal; }
   .route { display: grid; grid-template-columns: repeat(2, minmax(0, 340px)); gap: 16px; margin-top: 30px; font-family: var(--ff); }
   .route a { display: block; text-decoration: none; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.22); border-radius: 12px; padding: 20px 22px; color: #f0f3f6; transition: background .2s, border-color .2s, transform .2s; cursor: pointer; }
-  .route a:hover { background: rgba(255,255,255,.15); border-color: #e41e26; transform: translateY(-2px); }
-  .route a small { display: block; font-size: 11.5px; letter-spacing: 1.6px; text-transform: uppercase; color: #ff9299; margin-bottom: 6px; }
+  .route a:hover { background: rgba(255,255,255,.15); border-color: #1976d2; transform: translateY(-2px); }
+  .route a small { display: block; font-size: 11.5px; letter-spacing: 1.6px; text-transform: uppercase; color: #7cc0f5; margin-bottom: 6px; }
   .route a b { display: block; font-size: 20px; font-weight: 650; margin-bottom: 6px; }
   .route a span { display: block; font-size: 14px; color: #c6ced6; line-height: 1.45; }
-  .route a em { display: inline-block; margin-top: 14px; font-style: normal; font-weight: 600; font-size: 14px; background: #e41e26; color: #fff; padding: 9px 16px; border-radius: 6px; }
+  .route a em { display: inline-block; margin-top: 14px; font-style: normal; font-weight: 600; font-size: 14px; background: #1976d2; color: #fff; padding: 9px 16px; border-radius: 6px; }
   .route a.alt em { background: none; border: 1px solid #c6ced6; color: #f0f3f6; }
   .route-more { margin-top: 14px; font-size: 13.5px; color: #c6ced6; font-family: var(--ff); }
   .route-more span { color: #fff; text-decoration: underline; cursor: pointer; }
   .sub-h { font-size: 19px; color: #2c3e50; margin: 34px 0 6px; }
   .inline-cta { margin-top: 22px; display: flex; gap: 12px; flex-wrap: wrap; font-family: var(--ff); }
-  .inline-cta .a { background: #e41e26; color: #fff; font-weight: 600; padding: 11px 20px; border-radius: 6px; font-size: 14px; cursor: pointer; }
+  .inline-cta .a { background: #1976d2; color: #fff; font-weight: 600; padding: 11px 20px; border-radius: 6px; font-size: 14px; cursor: pointer; }
   .inline-cta .b { border: 1px solid #8a95a1; color: #2c3e50; padding: 11px 20px; border-radius: 6px; font-size: 14px; cursor: pointer; }
   .n1-cta-sec .inline-cta { margin-top: 0; }
   .n1-cta-sec .inline-cta .b { color: #e3e8ec; border-color: #7c8a98; }
@@ -530,17 +531,17 @@
   .n1-col, .n4-p, .n1-step { transition: transform .3s ease, box-shadow .3s ease, opacity .6s ease; }
   .n1-col:hover, .n4-p:hover, .n1-step:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(44,62,80,.12); }
   .n1-btn, .inline-cta .a, .inline-cta .b, #stickyCta { transition: transform .2s ease, box-shadow .2s ease, background-color .2s ease; }
-  .n1-btn:hover, .inline-cta .a:hover { transform: translateY(-1px); box-shadow: 0 8px 20px rgba(228,30,38,.35); }
+  .n1-btn:hover, .inline-cta .a:hover { transform: translateY(-1px); box-shadow: 0 8px 20px rgba(25,118,210,.35); }
   /* běžící pás rolí */
   .marquee { background: #2c3e50; overflow: hidden; padding: 14px 0; font-family: var(--ff); -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); }
   .mq-track { display: flex; width: max-content; animation: mq 48s linear infinite; }
   .marquee:hover .mq-track { animation-play-state: paused; }
   .mq-row { display: flex; align-items: center; }
   .mq-row span { color: #e3e8ec; font-size: 15px; font-weight: 500; letter-spacing: .3px; white-space: nowrap; padding: 0 18px; }
-  .mq-row i { font-style: normal; color: #e41e26; font-size: 10px; }
+  .mq-row i { font-style: normal; color: #1976d2; font-size: 10px; }
   @keyframes mq { to { transform: translateX(-50%); } }
   /* nadpisy sekcí: červená linka se „vytáhne“ při najetí */
-  .n1-sec h3::after, .n4-process h3::after { content: ""; display: block; width: 44px; height: 3px; border-radius: 2px; background: #e41e26; margin-top: 10px; transform: scaleX(0); transform-origin: left; transition: transform .7s .25s cubic-bezier(.2,.7,.25,1); }
+  .n1-sec h3::after, .n4-process h3::after { content: ""; display: block; width: 44px; height: 3px; border-radius: 2px; background: #1976d2; margin-top: 10px; transform: scaleX(0); transform-origin: left; transition: transform .7s .25s cubic-bezier(.2,.7,.25,1); }
   .n1-sec h3[style*="center"]::after { margin-left: auto; margin-right: auto; transform-origin: center; }
   .n1-sec h3.in::after, .n4-process h3.in::after { transform: scaleX(1); }
   .cs-quote { padding-top: 0; }
@@ -555,7 +556,7 @@
   /* tlačítko „nahoru“ */
   #toTop { position: fixed; right: 18px; bottom: 78px; z-index: 1200; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,.35); background: rgba(44,62,80,.9); color: #fff; font-size: 20px; line-height: 1; cursor: pointer; box-shadow: 0 8px 20px rgba(20,30,40,.25); opacity: 0; transform: translateY(10px); pointer-events: none; transition: opacity .3s, transform .3s, background-color .2s; }
   #toTop.show { opacity: 1; transform: none; pointer-events: auto; }
-  #toTop:hover { background: #e41e26; }
+  #toTop:hover { background: #1976d2; }
   @media (prefers-reduced-motion: reduce) { #toTop { transition: none; } }
   /* Moduly „připravujeme“ (rozhodnutí 25. 11.): skryté, odkrýt odstraněním atributu hidden */
   [hidden]{display:none !important;}
@@ -584,7 +585,7 @@
       <!-- Hlavička: logo, navigace, jedno hlavní tlačítko, mobilní menu -->
       <div class="n1-top">
         <div class="n1-brand" onclick="goTop()" style="cursor:pointer;" title="Zpět na úvod">
-          <div class="n1-logo" style="display:flex;align-items:center;gap:9px;"><svg viewBox="0 0 166 120" style="height:26px;width:36px;" aria-hidden="true"><path fill="#98a3ae" d="M8,120 V92 L32,84 V120 Z"/><path fill="#b8c2cc" d="M40,120 V74 L64,64 V120 Z"/><path fill="#cfd6dd" d="M72,120 V56 L96,44 V120 Z"/><path fill="#e3e8ec" d="M104,120 V40 L128,26 V120 Z"/><path fill="#e41e26" d="M136,120 L166,120 L151,8 Z"/></svg><span>Talent<span>Stone</span></span></div>
+          <div class="n1-logo" style="display:flex;align-items:center;gap:9px;"><svg viewBox="0 0 158 112" style="height:26px;width:36px;" aria-hidden="true"><path fill="#98a3ae" d="M0,112 V84 L24,76 V112 Z"/><path fill="#b4bec7" d="M32,112 V66 L56,56 V112 Z"/><path fill="#cbd3da" d="M64,112 V48 L88,36 V112 Z"/><path fill="#e3e8ec" d="M96,112 V32 L120,18 V112 Z"/><path fill="#5ab0f2" d="M128,112 L158,112 L147,36 L139,36 Z"/><circle fill="#5ab0f2" cx="143" cy="16" r="11"/></svg><span>Talent<span>Stone</span></span></div>
           <div class="n1-by">by <svg class="cs-logo" viewBox="0 0 348 36" role="img" aria-label="Cornerstone"><use href="#cs-logo"/></svg></div>
         </div>
         <nav class="n1-nav" id="mainNav"><span onclick="goTop()">Úvod</span><span onclick="jump(0,'sec-odbornici')">Pro odborníky</span><span onclick="jump(0,'sec-firmy')">Pro firmy</span><span onclick="jump(0,'sec-kandidati')">Career Navigation</span><span onclick="jump(0,'sec-ceny')">Tržiště služeb</span><span onclick="jump(0,'sec-faq')">FAQ</span></nav>
@@ -610,8 +611,8 @@
         </div>
         <svg class="ridge" viewBox="0 -10 1200 80" preserveAspectRatio="none" aria-hidden="true">
           <path fill="#ffffff" d="M0,70 L0,30 L90,46 L170,16 L260,40 L340,24 L430,48 L520,10 L610,38 L700,20 L790,44 L880,12 L970,36 L1060,22 L1150,46 L1200,28 L1200,70 Z"/>
-          <path class="pole" stroke="#e41e26" stroke-width="2.5" fill="none" d="M520,10 L520,-6"/>
-          <path class="flag" fill="#e41e26" d="M520,-6 L538,-1 L520,4 Z"/>
+          <path class="pole" stroke="#1976d2" stroke-width="2.5" fill="none" d="M520,10 L520,-6"/>
+          <path class="flag" fill="#1976d2" d="M520,-6 L538,-1 L520,4 Z"/>
         </svg>
       </div>
 
@@ -627,7 +628,7 @@
 
       <!-- 1) PRO ODBORNÍKY: pět pilířů -->
       <div class="n4-process" id="sec-odbornici" style="background:#fff;">
-        <div class="kicker" style="font-size:11px;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px;color:#b3151e;">Pro odborníky · TalentStone Leadership Network</div>
+        <div class="kicker" style="font-size:11px;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px;color:#1565c0;">Pro odborníky · TalentStone Leadership Network</div>
         <h3>Kariérní změna neznamená začínat znovu</h3>
         <p class="lead">Znamená najít nový způsob, jak využít zkušenosti, znalosti a kontakty budované po mnoho let. Začínáme dvěma kroky: prověřený profil v síti a Career Navigation. Další programy připravujeme.</p>
         <div class="n4-pgrid">
@@ -693,7 +694,7 @@
           <div class="n1-step"><i>04</i><b>Další příležitost</b><span>Nová role, interim nebo projekt. Firmy hledají v síti prověřených lidí.</span></div>
         </div>
         <div style="margin-top:24px;font-family:var(--ff);font-size:12.5px;color:#5c6875;background:#eef1f4;border-radius:10px;padding:14px 18px;">
-          <b style="color:#2c3e50;">Podmínky a ceník zašleme na vyžádání.</b> <span style="color:#b3151e;text-decoration:underline;cursor:pointer;font-weight:600;white-space:nowrap;" onclick="jump(0,'sec-prihlaska')">Požádat o úvodní rozhovor →</span> · <span style="color:#b3151e;text-decoration:underline;cursor:pointer;font-weight:600;white-space:nowrap;" onclick="jump(0,'sec-poptavka')">Poptat outplacement pro firmu →</span>
+          <b style="color:#2c3e50;">Podmínky a ceník zašleme na vyžádání.</b> <span style="color:#1565c0;text-decoration:underline;cursor:pointer;font-weight:600;white-space:nowrap;" onclick="jump(0,'sec-prihlaska')">Požádat o úvodní rozhovor →</span> · <span style="color:#1565c0;text-decoration:underline;cursor:pointer;font-weight:600;white-space:nowrap;" onclick="jump(0,'sec-poptavka')">Poptat outplacement pro firmu →</span>
         </div>
       </div>
 
@@ -719,7 +720,7 @@
         <h4 class="sub-h">WorkHub™: práce, která drží v rytmu</h4>
         <p class="lead">Mikroúkoly, krátkodobé projekty a testovací zakázky od partnerských firem, vždy za odměnu nad minimální mzdou. Kandidáti neztrácejí kompetence a partneři vidí reálný výkon.</p>
         <div style="margin-top:24px;font-family:var(--ff);font-size:12.5px;color:#5c6875;background:#eef1f4;border-radius:10px;padding:14px 18px;">
-          <b style="color:#2c3e50;">Chcete se postarat o své propouštěné?</b> Vstup kandidátů hradíte vy jako partner — konkrétní ceník zašleme na vyžádání. <span style="color:#b3151e;text-decoration:underline;cursor:pointer;font-weight:600;white-space:nowrap;" onclick="jump(0,'sec-poptavka')">Poptat outplacement →</span>
+          <b style="color:#2c3e50;">Chcete se postarat o své propouštěné?</b> Vstup kandidátů hradíte vy jako partner — konkrétní ceník zašleme na vyžádání. <span style="color:#1565c0;text-decoration:underline;cursor:pointer;font-weight:600;white-space:nowrap;" onclick="jump(0,'sec-poptavka')">Poptat outplacement →</span>
         </div>
       </div>
 
@@ -736,7 +737,7 @@
             <span class="btn o" style="margin-top:10px;" onclick="jump(0,'sec-poptavka')">Vyžádat ceník</span>
           </div>
           <div class="n1-col rock" style="background:#2c3e50;color:#f0f3f6;border-color:#2c3e50;">
-            <i style="color:#ff9299;">◆</i><b style="color:#f0f3f6;">Interim &amp; expertní role</b>
+            <i style="color:#7cc0f5;">◆</i><b style="color:#f0f3f6;">Interim &amp; expertní role</b>
             <span style="color:#c6ced6;margin-bottom:8px;">Interim mandáty a shadow management<br>Mentoring, koučink, projektové role<br>Stáže — sazby vždy nad minimální mzdou<br>Fee platí zadavatel, ne expert</span>
             <span style="color:#b8c2cc;">Sazby expertů dle oboru a rozsahu — transparentně před podpisem</span>
             <span class="btn" style="margin-top:10px;" onclick="jump(0,'sec-poptavka')">Vyžádat ceník</span>
@@ -829,7 +830,7 @@
       <div class="n1-foot">
         <div>
           <div class="n1-brand">
-            <div class="n1-logo" style="font-size:16px;display:flex;align-items:center;gap:7px;"><svg viewBox="0 0 166 120" style="height:20px;width:28px;" aria-hidden="true"><path fill="#98a3ae" d="M8,120 V92 L32,84 V120 Z"/><path fill="#b8c2cc" d="M40,120 V74 L64,64 V120 Z"/><path fill="#cfd6dd" d="M72,120 V56 L96,44 V120 Z"/><path fill="#e3e8ec" d="M104,120 V40 L128,26 V120 Z"/><path fill="#e41e26" d="M136,120 L166,120 L151,8 Z"/></svg><span>Talent<span>Stone</span></span></div>
+            <div class="n1-logo" style="font-size:16px;display:flex;align-items:center;gap:7px;"><svg viewBox="0 0 158 112" style="height:20px;width:28px;" aria-hidden="true"><path fill="#98a3ae" d="M0,112 V84 L24,76 V112 Z"/><path fill="#b4bec7" d="M32,112 V66 L56,56 V112 Z"/><path fill="#cbd3da" d="M64,112 V48 L88,36 V112 Z"/><path fill="#e3e8ec" d="M96,112 V32 L120,18 V112 Z"/><path fill="#5ab0f2" d="M128,112 L158,112 L147,36 L139,36 Z"/><circle fill="#5ab0f2" cx="143" cy="16" r="11"/></svg><span>Talent<span>Stone</span></span></div>
             <div class="n1-by">by <svg class="cs-logo" viewBox="0 0 348 36" role="img" aria-label="Cornerstone"><use href="#cs-logo"/></svg></div>
           </div>
           <span style="display:block;margin-top:10px;">© 2026 TalentStone · služba hlavičky Cornerstone · Nad Akáty 1607/6, Praha 4 · IČO: doplníme · testovací verze</span>
