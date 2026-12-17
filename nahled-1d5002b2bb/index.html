@@ -108,6 +108,9 @@ blockquote footer{color:var(--muted);font-size:18px}
 .ticks li::before{content:"";position:absolute;left:0;top:.45em;width:18px;height:10px;border-left:3px solid var(--tick);border-bottom:3px solid var(--tick);transform:rotate(-45deg)}
 .ticks b{color:var(--ink)}
 .narrow{max-width:860px}
+.consg{margin:28px 0 20px;align-items:start}.cons{display:flex;flex-direction:column}.cons .tag{color:var(--acc);font-weight:700;font-size:16px;margin:0 0 6px}.cons h3{margin:0 0 10px}
+.cons details{margin:16px 0 18px;border-top:1px solid var(--line);padding-top:14px}.cons summary{cursor:pointer;font-weight:700;color:var(--ink);list-style:none}.cons summary::after{content:" +";color:var(--tick)}.cons details[open] summary::after{content:" –"}
+.ticks.sm{margin:10px 0 0}.ticks.sm li{font-size:16px;margin:2px 0;line-height:1.45}.cons .more{margin-top:auto;font-weight:700;color:var(--acc)}
 .faq details{border-bottom:1px solid var(--line);padding:18px 0}
 .faq summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:20px;list-style:none;display:flex;justify-content:space-between;gap:16px}
 .faq summary::after{content:"+";color:var(--tick);font-size:28px;line-height:.8}
@@ -148,7 +151,7 @@ blockquote footer{color:var(--muted);font-size:18px}
     <a class="logo " href="#top" aria-label="TalentStone – na začátek"><svg class="mk" viewBox="0 0 165 112" aria-hidden="true"><g><path class="b0" d="M0,112 V84 L24,76 V112 Z"/><path class="b1" d="M32,112 V66 L56,56 V112 Z"/><path class="b2" d="M64,112 V48 L88,36 V112 Z"/><path class="b3" d="M96,112 V32 L120,18 V112 Z"/><g class="fg"><path d="M127.8,112.0 L164.2,112.0 L152.5,29.6 L139.5,29.6 Z"/><circle cx="146.0" cy="15.4" r="10.4"/></g></g></svg><span class="wm"><span><span class="t1">Talent</span><span class="t2">Stone</span></span><small>by <svg class="cs" viewBox="0 0 348 36" aria-label="Cornerstone"><use href="#cs-logo"/></svg></small></span></a>
     <nav><a href="#career">Career Navigation</a><a href="#outplacement">Outplacement</a><a href="#postup">Jak to probíhá</a><a href="#faq">Otázky</a></nav>
     <button class="mode" id="mode" type="button" aria-pressed="false" title="Přepnout tmavý a světlý režim"><span class="m-moon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><g stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg></span><span class="m-sun"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></span><span class="lbl m-moon">Světlý režim</span><span class="lbl m-sun">Tmavý režim</span></button>
-    <a class="btn d" href="#prihlaska">Úvodní rozhovor</a>
+    <a class="btn d" href="#career">Vybrat konzultaci</a>
   </div>
 </header>
 
@@ -159,7 +162,7 @@ blockquote footer{color:var(--muted);font-size:18px}
       <h1>Odbornost, na kterou se staví.</h1>
       <p class="lead">Career Navigation a outplacement pro manažery a specialisty s dlouholetou praxí. Osobně, s konzultantem, který zná trh. Pod hlavičkou Cornerstone.</p>
       <div class="routes">
-        <a href="#prihlaska"><small>Jsem manažer nebo specialista</small><b>Končím ve firmě nebo chci změnu. Chci vědět, kde své zkušenosti uplatnit.</b><em>Domluvit úvodní rozhovor</em></a>
+        <a href="#career"><small>Jsem manažer nebo specialista</small><b>Končím ve firmě nebo chci změnu. Chci vědět, kde své zkušenosti uplatnit.</b><em>Vybrat konzultaci</em></a>
         <a href="#poptavka"><small>Jsem z firmy</small><b>Propouštíme a chceme se o odcházející lidi postarat.</b><em>Poptat outplacement</em></a>
       </div>
     </div>
@@ -175,10 +178,10 @@ blockquote footer{color:var(--muted);font-size:18px}
 <section id="career" class="band">
   <div class="in">
     <p class="kick">Career Navigation · pro jednotlivce</p>
-    <h2>Kariérní změna neznamená začínat znovu.</h2>
-    <p class="lead">Znamená najít nový způsob, jak využít zkušenosti, znalosti a kontakty, které jste budovali roky.</p>
-    <div class="grid4"><div class="card"><h3>Osobní konzultace</h3><p>Kde jste, co umíte a kam dál. S konzultantem, který zná trh a ví, co firmy hledají.</p></div><div class="card"><h3>Životopis a LinkedIn</h3><p>Aby z nich bylo vidět, co jste skutečně dokázali, ne jen kde jste seděli.</p></div><div class="card"><h3>Nácvik pohovoru</h3><p>Včetně otázek, které padají lidem po padesátce, a odpovědí, které fungují.</p></div><div class="card"><h3>Plán dalšího kroku</h3><p>Zaměstnání, interim, poradenství nebo dozorčí rada. Jasný plán místo tápání.</p></div></div>
-    <a class="btn" href="#prihlaska">Domluvit úvodní rozhovor</a>
+    <h2>Každý kariérní krok si zaslouží dobré rozhodnutí.</h2>
+    <p class="lead">Využijte zkušenosti profesionálních headhunterů při hledání práce, přípravě na výběrové řízení nebo plánování další kariéry. Poradíme i s tím, jaká mzda odpovídá vašim zkušenostem, a s vyjednáváním podmínek.</p>
+    <div class="grid2 consg"><div class="card cons"><p class="tag">Životopis, který vás reprezentuje.</p><h3>Životopis a LinkedIn</h3><p>Zjistěte, jak váš životopis vnímají zaměstnavatelé a headhunteři. Pomůžeme vám lépe ukázat zkušenosti, kompetence a výsledky.</p><details><summary>Co konzultace zahrnuje</summary><ul class="ticks sm"><li>Analýza životopisu očima zaměstnavatele a headhuntera</li><li>Doporučení k obsahu, struktuře a vzhledu</li><li>Silné a slabé stránky vašeho profesního profilu</li><li>Jak ukázat konkrétní výsledky a úspěchy</li><li>Úprava pro ATS systémy a nábor s pomocí AI</li><li>Úprava životopisu pro konkrétní pozici</li><li>Zpětná vazba a úprava LinkedIn profilu</li></ul></details><a class="more" href="#prihlaska">Vybrat termín</a></div><div class="card cons"><p class="tag">Pohovor s větší jistotou.</p><h3>Příprava na pohovor</h3><p>Připravte se s někým, kdo zná výběrová řízení ze strany zaměstnavatele. Naučíte se přesvědčivě mluvit o svých zkušenostech a zvládnout i nepříjemné otázky.</p><details><summary>Co konzultace zahrnuje</summary><ul class="ticks sm"><li>Simulace pohovoru se zpětnou vazbou</li><li>Kompetenční a behaviorální otázky, metoda STAR</li><li>Jak mluvit o zkušenostech, motivaci a úspěších</li><li>Otázky na ukončení předchozího pracovního poměru</li><li>Obtížné a nečekané otázky</li><li>Verbální a neverbální komunikace</li><li>Vaše vlastní otázky na zaměstnavatele</li></ul></details><a class="more" href="#prihlaska">Vybrat termín</a></div><div class="card cons"><p class="tag">Najděte svůj další směr.</p><h3>Kariérní konzultace</h3><p>Přemýšlíte o změně, posunu nebo novém oboru? Hledáte práci a nevíte, jak firmy oslovit? Zorientujeme se ve vašich možnostech a nastavíme strategii hledání.</p><details><summary>Co konzultace zahrnuje</summary><ul class="ticks sm"><li>Zhodnocení kariéry, zkušeností a kompetencí</li><li>Silné stránky a profesní potenciál</li><li>Možnosti růstu nebo změny oboru v kontextu trhu</li><li>Kariérní cíle, priority a vhodné pozice</li><li>Kde a jak hledat, LinkedIn a budování kontaktů</li><li>Jak oslovit zaměstnavatele, recruitery a headhuntery</li><li>Proč dosavadní hledání nevychází</li><li>AI nástroje při hledání práce</li><li>Konkrétní akční plán</li></ul></details><a class="more" href="#prihlaska">Vybrat termín</a></div><div class="card cons"><p class="tag">Vyjednávejte s jistotou.</p><h3>Pracovní nabídka a mzda</h3><p>Máte nabídku a nejste si jistí? Rozhodujete se mezi více nabídkami nebo čekáte na další výběrové řízení? Porovnáme příležitosti, posoudíme odměnu podle trhu a připravíme vyjednávání.</p><details><summary>Co konzultace zahrnuje</summary><ul class="ticks sm"><li>Nezávislé zhodnocení nabídky</li><li>Porovnání mzdy s aktuální situací na trhu</li><li>Porovnání více nabídek, výhody a nevýhody</li><li>Strategie, když máte nabídku a čekáte na další</li><li>Jak získat čas na rozhodnutí</li><li>Náplň práce, odpovědnost, růst a rizika nabídky</li><li>Strategie vyjednávání o mzdě a benefitech</li><li>Jak nabídku přijmout nebo slušně odmítnout</li></ul></details><a class="more" href="#prihlaska">Vybrat termín</a></div></div>
+    <p class="note">Každá konzultace trvá hodinu. Životopis nám pošlete předem, abychom společný čas využili naplno.</p>
   </div>
 </section>
 
@@ -195,8 +198,8 @@ blockquote footer{color:var(--muted);font-size:18px}
 <section id="postup" class="band alt">
   <div class="in">
     <h2>Jak to probíhá</h2>
-    <p class="lead">Čtyři kroky. Na začátku vždy osobní rozhovor zdarma.</p>
-    <ol class="steps"><li><b>Úvodní rozhovor</b><span>Zdarma a nezávazně. Kde jste, co chcete a co vám můžeme nabídnout.</span></li><li><b>Registrace</b><span>Roční registrace včetně úvodního balíčku Career Navigation.</span></li><li><b>Příprava</b><span>Životopis a LinkedIn, nácvik pohovoru, kam vaše zkušenosti nést dál.</span></li><li><b>Další krok</b><span>Víte, kam míříte, a umíte to firmám říct. Konzultant zůstává po ruce.</span></li></ol>
+    <p class="lead">Jednoduše, bez balíčků, které nepotřebujete.</p>
+    <ol class="steps"><li><b>Vyberete konzultaci</b><span>Jednu ze čtyř, podle toho, co právě řešíte. Nevíte? Poradíme.</span></li><li><b>Domluvíme termín</b><span>Vyplníte krátký formulář, ozveme se. Konzultace trvá hodinu.</span></li><li><b>Pošlete životopis</b><span>Předem, abychom se připravili a hodinu využili naplno.</span></li><li><b>Odcházíte s plánem</b><span>Konkrétní doporučení a další kroky. Konzultant zůstává po ruce.</span></li></ol>
   </div>
 </section>
 
@@ -213,13 +216,13 @@ blockquote footer{color:var(--muted);font-size:18px}
 <section id="faq" class="band alt">
   <div class="in narrow">
     <h2>Časté otázky</h2>
-    <div class="faq"><details open><summary>Kolik to stojí?</summary><p>Úvodní rozhovor je zdarma. Career Navigation pro jednotlivce je roční registrace včetně úvodního balíčku. Outplacement hradí firma podle rozsahu. Ceny pošleme na vyžádání.</p></details><details><summary>Jsem po padesátce. Má to pro mě smysl?</summary><p>Právě pro vás to stavíme. Praxe je u nás důvod, ne překážka. Pomůžeme vám ji ukázat tak, aby jí firmy rozuměly.</p></details><details><summary>Najdete mi práci?</summary><p>Nejsme agentura práce a místo vám slibovat nebudeme. Připravíme vás tak, abyste věděli, kam míříte, a firmy vás našly podle toho, co umíte.</p></details><details><summary>Čím se lišíte od pracovních portálů?</summary><p>Neprodáváme inzeráty. Pracujeme s vámi osobně, s konzultantem s mnohaletou praxí v executive search.</p></details><details><summary>Jak dlouho to trvá?</summary><p>Úvodní balíček obvykle zabere několik týdnů. Tempo přizpůsobíme vaší situaci.</p></details><details><summary>Propouštíme. Jak outplacement objednat?</summary><p>Vyplňte poptávku nebo nám napište. Ozveme se, domluvíme rozsah a nabídku pošleme do několika dnů.</p></details></div>
+    <div class="faq"><details open><summary>Kolik to stojí a jak dlouho konzultace trvá?</summary><p>Konzultace trvá hodinu. Cenu vám řekneme předem a pošleme ji na vyžádání. Outplacement hradí firma podle rozsahu.</p></details><details><summary>Jsem po padesátce. Má to pro mě smysl?</summary><p>Právě pro vás to stavíme. Praxe je u nás důvod, ne překážka. Pomůžeme vám ji ukázat tak, aby jí firmy rozuměly.</p></details><details><summary>Najdete mi práci?</summary><p>Nejsme agentura práce a místo vám slibovat nebudeme. Připravíme vás tak, abyste věděli, kam míříte, a firmy vás našly podle toho, co umíte.</p></details><details><summary>Čím se lišíte od pracovních portálů?</summary><p>Neprodáváme inzeráty. Pracujeme s vámi osobně, s konzultantem s mnohaletou praxí v executive search.</p></details><details><summary>Kdo konzultace vede?</summary><p>Konzultanti s mnohaletou praxí v executive search. Znají výběrová řízení ze strany zaměstnavatele a vědí, co firmy hledají.</p></details><details><summary>Propouštíme. Jak outplacement objednat?</summary><p>Vyplňte poptávku nebo nám napište. Ozveme se, domluvíme rozsah a nabídku pošleme do několika dnů.</p></details></div>
   </div>
 </section>
 
 <section class="band">
   <div class="in grid2 forms">
-    <div id="prihlaska"><div class="form"><h3>Domluvit úvodní rozhovor</h3><p>Zdarma a nezávazně, zabere zhruba 15 minut. Ozveme se vždy.</p><iframe data-tally-src="https://tally.so/embed/db02dz?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" height="520" title="Career Navigation – TalentStone"></iframe><p class="fb">Formulář se nezobrazil? <a href="https://tally.so/r/db02dz" target="_blank" rel="noopener">Otevřete ho v novém okně</a>.</p></div></div>
+    <div id="prihlaska"><div class="form"><h3>Objednat konzultaci</h3><p>Napište, co řešíte, a přiložte životopis. Ozveme se a domluvíme termín.</p><iframe data-tally-src="https://tally.so/embed/db02dz?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" height="520" title="Career Navigation – TalentStone"></iframe><p class="fb">Formulář se nezobrazil? <a href="https://tally.so/r/db02dz" target="_blank" rel="noopener">Otevřete ho v novém okně</a>.</p></div></div>
     <div id="poptavka"><div class="form"><h3>Poptat outplacement</h3><p>Zdarma a nezávazně. Ozve se vám osobní konzultant.</p><iframe data-tally-src="https://tally.so/embed/kbG7Qj?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" height="520" title="Poptávka outplacementu – TalentStone"></iframe><p class="fb">Formulář se nezobrazil? <a href="https://tally.so/r/kbG7Qj" target="_blank" rel="noopener">Otevřete ho v novém okně</a>.</p></div></div>
   </div>
 </section>
@@ -239,7 +242,7 @@ blockquote footer{color:var(--muted);font-size:18px}
 <section class="band dark final">
   <div class="in">
     <h2>Vaše zkušenosti jsou příliš cenné na to, aby zůstaly nevyužité.</h2>
-    <div class="row"><a class="btn d" href="#prihlaska">Domluvit úvodní rozhovor</a><a class="btn ghost" href="#poptavka">Poptat outplacement</a></div>
+    <div class="row"><a class="btn d" href="#career">Vybrat konzultaci</a><a class="btn ghost" href="#poptavka">Poptat outplacement</a></div>
   </div>
 </section>
 
