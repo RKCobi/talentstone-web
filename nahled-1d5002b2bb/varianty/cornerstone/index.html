@@ -11,7 +11,7 @@
 <style>
 @font-face{font-family:'Source Sans 3';font-style:normal;font-weight:200 900;font-display:swap;src:url(../../../fonts/source-sans-3-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:'Source Sans 3';font-style:normal;font-weight:200 900;font-display:swap;src:url(../../../fonts/source-sans-3-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-:root{color-scheme:light;--dark:#0D1427;--dark2:#182C51;--ink:#0D1427;--text:#22304A;--muted:#4F5B73;--bg:#FFFFFF;--bg2:#F1F5F9;--line:#DCE4EE;--acc:#E41E26;--acc-h:#B3151E;--acc-ink:#FFFFFF;--accd:#E41E26;--accd-h:#FF3B42;--accd-ink:#FFFFFF;--accdt:#9CC2EE;--link:#194783;--ond:#FFFFFF;--ond2:#C3CFE0;--tint:#D8E8F5}
+:root{color-scheme:light;--dark:#0D1427;--dark2:#182C51;--ink:#0D1427;--text:#22304A;--muted:#4F5B73;--bg:#FFFFFF;--bg2:#F1F5F9;--line:#DCE4EE;--acc:#E41E26;--acc-h:#B3151E;--acc-ink:#FFFFFF;--accd:#E41E26;--accd-h:#FF3B42;--accd-ink:#FFFFFF;--accdt:#9CC2EE;--link:#194783;--ond:#FFFFFF;--ond2:#C3CFE0;--tint:#D8E8F5;--tick:#E41E26}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
@@ -93,12 +93,12 @@ blockquote p{font-size:clamp(24px,2.6vw,32px);line-height:1.35;color:var(--ink);
 blockquote footer{color:var(--muted);font-size:18px}
 .ticks{list-style:none;padding:0;margin:0;display:grid;gap:14px}
 .ticks li{position:relative;padding-left:34px;font-size:19px}
-.ticks li::before{content:"";position:absolute;left:0;top:.45em;width:18px;height:10px;border-left:3px solid var(--acc);border-bottom:3px solid var(--acc);transform:rotate(-45deg)}
+.ticks li::before{content:"";position:absolute;left:0;top:.45em;width:18px;height:10px;border-left:3px solid var(--tick);border-bottom:3px solid var(--tick);transform:rotate(-45deg)}
 .ticks b{color:var(--ink)}
 .narrow{max-width:860px}
 .faq details{border-bottom:1px solid var(--line);padding:18px 0}
 .faq summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:20px;list-style:none;display:flex;justify-content:space-between;gap:16px}
-.faq summary::after{content:"+";color:var(--acc);font-size:28px;line-height:.8}
+.faq summary::after{content:"+";color:var(--tick);font-size:28px;line-height:.8}
 .faq details[open] summary::after{content:"–"}
 .faq p{margin:12px 0 0;color:var(--muted);font-size:18px}
 .forms{align-items:start;margin:0 auto}
@@ -262,7 +262,7 @@ blockquote footer{color:var(--muted);font-size:18px}
     <a class="logo sm" href="#top" aria-label="TalentStone – na začátek"><svg viewBox="0 0 165 112" aria-hidden="true"><path fill="#5E7BA6" d="M0,112 V84 L24,76 V112 Z"/><path fill="#8AA2C4" d="M32,112 V66 L56,56 V112 Z"/><path fill="#B7C7DD" d="M64,112 V48 L88,36 V112 Z"/><path fill="#E3EAF3" d="M96,112 V32 L120,18 V112 Z"/><path fill="#FF3B42" d="M127.8,112.0 L164.2,112.0 L152.5,29.6 L139.5,29.6 Z"/><circle fill="#FF3B42" cx="146.0" cy="15.4" r="10.4"/></svg><span class="wm"><span><span style="color:#FFFFFF">Talent</span><span style="color:#B7C7DD">Stone</span></span><small>by <svg class="cs" viewBox="0 0 348 36" aria-label="Cornerstone"><use href="#cs-logo"/></svg></small></span></a>
     <p>© 2026 TalentStone · služba hlavičky Cornerstone · Nad Akáty 1607/6, Praha 4 · IČO doplníme · testovací verze<br>
     <a href="#odbornici">Odborníci</a> · <a href="#firmy">Pro firmy</a> · <a href="#career">Career Navigation</a> · <a href="https://talentstone.eu/zpco.html">Soukromí a GDPR</a> · <a href="#cornerstone">Kontakt</a></p>
-    <p class="note">Druhá varianta: <a href="../ic/">iC Talents</a></p>
+    <p class="note">Další varianty: <a href="../ic/">iC Talents</a> · <a href="../ic-2027/">iC Talents 2027</a></p>
   </div>
 </footer>
 <script>
